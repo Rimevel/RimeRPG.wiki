@@ -44,8 +44,3 @@ This is the most powerful of actions. As the name suggests they can be used at *
 **GM rolls for damage.**
 
 **GM:** "The blow is completely blocked by your shield to the goblins great frustration. He looks at you with pure hate in his eyes."
-
-###
-
-### Target
-The target is everything! Every place/room and enemy has its own target value between 1 and 20. This is often represented with a D20 placed next to the room or enemy in question so that everyone at the table can see what the target value is. The target is the general value of difficulty of the particular thing it represents. When a PC makes a sucess
