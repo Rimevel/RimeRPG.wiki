@@ -1,0 +1,1 @@
+Welcome to RimeRPG, a compact and hopefully not to complicated RPG system that gets rid of just the right amount of complexity to make playing tabletop RPGs with any type of player fast and easy.
